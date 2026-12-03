@@ -7,13 +7,39 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <TextView
-        android:layout_width="wrap_content"
+   <EditText
+       android:id:="@+id/edtMaQuay"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_marginTop="8dp"
+       android:hint=" Ma quay"
+       android:inputType="text"/>
+    <EditText
+        android:id:="@+id/edtTenVatTu"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
+        android:layout_marginTop="8dp"
+        android:hint=" Nhập tên vật tu"
+        android:inputType="text"/>
+    <EditText
+        android:id:="@+id/edtTonKhoDau"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint=" Nhap tồn kho đầu (1-9)"
+        android:inputType="text"/>
+    <EditText
+        android:id:="@+id/edtThem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint=" Thêm vật tư"
+        android:inputType="text"/>
+    <EditText
+        android:id:="@+id/edtDangchon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint=" Vật tư đang chọn "
+        android:inputType="text"/>
 </androidx.constraintlayout.widget.ConstraintLayout>
